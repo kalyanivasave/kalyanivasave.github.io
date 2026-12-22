@@ -1,8 +1,8 @@
 /* Configuration Portfolio Cockpit. Styles are scoped to .cockpit so they don't touch the rest of the site. */
 .cockpit{
-  --bg:#F5F3EE; --panel:#FFFFFF; --panel-2:#F5F3EE; --ink:#263431; --ink-2:#66736E; --ink-3:#8C958F;
-  --line:#E3E4DC; --line-2:#ECEAE3; --brand:#255B52; --focus:#255B52;
-  --a-quickship:#0E7C66; --a-keep:#66736E; --a-reprice:#A86400; --a-restrict:#6A4BA3;
+  --bg:#F7F7F7; --panel:#FFFFFF; --panel-2:#F7F7F7; --ink:#111111; --ink-2:#555555; --ink-3:#8A8A8A;
+  --line:#E6E6E6; --line-2:#EFEFEF; --brand:#1F3A5F; --focus:#1F3A5F;
+  --a-quickship:#0E7C66; --a-keep:#555555; --a-reprice:#A86400; --a-restrict:#6A4BA3;
   --a-merge:#2F6F9F; --a-phaseout:#C4561A; --a-retire:#B42318;
   --ok:#0E7C66; --bad:#B42318; --warn:#A86400;
   --sans:var(--font-body); --cond:var(--font-head);
@@ -52,8 +52,8 @@
 .cockpit .share-row{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:10px;font-size:13px}
 .cockpit .bar{display:flex;height:26px;border-radius:5px;overflow:hidden;border:1px solid var(--line)}
 .cockpit .bar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;min-width:0;white-space:nowrap;overflow:hidden}
-.cockpit .cA{background:#1C4740}
-.cockpit .cB{background:#5E8F82}
+.cockpit .cA{background:#162B47}
+.cockpit .cB{background:#5B7290}
 .cockpit .cC{background:#B42318}
 .cockpit .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-2);margin-top:8px}
 .cockpit .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
@@ -119,15 +119,15 @@
 @media (prefers-reduced-motion:reduce){.cockpit .toast{transition:none}}
 
 /* Clickable step navigation */
-.cockpit .ck-hint{margin:6px 0 10px;font-size:15px;color:#1C4740;font-weight:500}
-.cockpit .ck-hint b{color:#255B52}
+.cockpit .ck-hint{margin:6px 0 10px;font-size:15px;color:#162B47;font-weight:500}
+.cockpit .ck-hint b{color:#1F3A5F}
 .cockpit nav.steps{gap:6px;align-items:center;margin:4px 0 22px}
-.cockpit nav.steps button{border:1.5px solid #B9D3CB;background:#fff;color:#1C4740;font-weight:600;cursor:pointer;box-shadow:0 1px 2px rgba(38,52,49,.06);transition:background .15s,border-color .15s,transform .15s}
-.cockpit nav.steps button:hover{border-color:#255B52;background:#E6EFEC;transform:translateY(-1px)}
-.cockpit nav.steps button .n{background:#E6EFEC;color:#255B52;border:1px solid #B9D3CB}
-.cockpit nav.steps button[aria-current="page"]{background:#255B52;border-color:#255B52;color:#fff;box-shadow:0 6px 16px -8px rgba(37,91,82,.6)}
-.cockpit nav.steps button[aria-current="page"] .n{background:#fff;color:#255B52;border-color:#fff}
-.cockpit nav.steps .sep{width:auto;height:auto;background:none;color:#8C958F;font-size:16px;line-height:1}
+.cockpit nav.steps button{border:1.5px solid #C9D3E0;background:#fff;color:#162B47;font-weight:600;cursor:pointer;box-shadow:0 1px 2px rgba(17, 17, 17,.06);transition:background .15s,border-color .15s,transform .15s}
+.cockpit nav.steps button:hover{border-color:#1F3A5F;background:#EDF1F6;transform:translateY(-1px)}
+.cockpit nav.steps button .n{background:#EDF1F6;color:#1F3A5F;border:1px solid #C9D3E0}
+.cockpit nav.steps button[aria-current="page"]{background:#1F3A5F;border-color:#1F3A5F;color:#fff;box-shadow:0 6px 16px -8px rgba(31, 58, 95,.6)}
+.cockpit nav.steps button[aria-current="page"] .n{background:#fff;color:#1F3A5F;border-color:#fff}
+.cockpit nav.steps .sep{width:auto;height:auto;background:none;color:#8A8A8A;font-size:16px;line-height:1}
 .cockpit nav.steps .sep::after{content:"\2192"}
 .cockpit nav.steps .sep[style]::after{content:""}
 @media (prefers-reduced-motion: reduce){.cockpit nav.steps button{transition:none}.cockpit nav.steps button:hover{transform:none}}
@@ -136,6 +136,6 @@
 .cockpit .table-wrap th:last-child,
 .cockpit .table-wrap td:last-child{position:sticky;right:0}
 .cockpit .table-wrap th:last-child{z-index:2;background:var(--panel-2)}
-.cockpit .table-wrap td:last-child{z-index:1;background:var(--panel);box-shadow:-8px 0 10px -10px rgba(38,52,49,.35)}
+.cockpit .table-wrap td:last-child{z-index:1;background:var(--panel);box-shadow:-8px 0 10px -10px rgba(17, 17, 17,.35)}
 .cockpit .table-wrap tr.row:hover td:last-child,
 .cockpit .table-wrap tr.sel td:last-child{background:var(--panel-2)}

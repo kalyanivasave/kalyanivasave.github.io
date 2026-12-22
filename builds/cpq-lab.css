@@ -1,0 +1,80 @@
+/* CPQ Lab case study page. Uses the site palette: ink #111111, sage #1F3A5F, stone #F7F7F7. */
+
+.cq-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin-top: 32px; border: 1px solid #E6E6E6; border-radius: 22px; overflow: hidden; background: #FFFFFF; }
+.cq-stats div { padding: 20px 22px; }
+.cq-stats div + div { border-left: 1px solid #E6E6E6; }
+.cq-stats b { display: block; font-family: "Space Grotesk", "Helvetica Neue", Arial, sans-serif; font-size: 2rem; font-weight: 700; color: #1F3A5F; line-height: 1.1; letter-spacing: -0.02em; }
+.cq-stats span { color: #555555; font-size: 0.92rem; }
+
+/* Product walkthrough */
+.cq-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.cq-shot { margin: 0; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.15s, box-shadow 0.15s; }
+.cq-shot:hover { border-color: #111111; box-shadow: 0 1px 2px rgba(17, 17, 17, 0.05), 0 16px 40px -22px rgba(17, 17, 17, 0.2); }
+.cq-shot.feature-shot { grid-column: 1 / -1; flex-direction: row; border-color: #1F3A5F; }
+.cq-shot-img { display: block; width: 100%; padding: 0; border: 0; background: #F7F7F7; cursor: zoom-in; border-bottom: 1px solid #E6E6E6; aspect-ratio: 1500 / 940; overflow: hidden; }
+.cq-shot-img img { width: 100%; height: 100%; object-fit: cover; object-position: top left; user-select: none; -webkit-user-drag: none; }
+.cq-shot.feature-shot .cq-shot-img { flex: 0 0 64%; border-bottom: 0; border-right: 1px solid #E6E6E6; }
+.cq-shot figcaption { padding: 18px 20px 22px; }
+.cq-shot.feature-shot figcaption { align-self: center; padding: 28px 32px; }
+.cq-shot h3 { font-size: 1.12rem; margin: 10px 0 6px; }
+.cq-shot.feature-shot h3 { font-size: 1.6rem; }
+.cq-shot p { margin: 0; color: #555555; font-size: 0.95rem; }
+.cq-shot .pill { margin-bottom: 0; }
+
+.cq-lb { position: fixed; inset: 0; z-index: 60; background: rgba(17, 17, 17, 0.88); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.cq-lb[hidden] { display: none; }
+.cq-lb-in { position: relative; max-width: 900px; width: 100%; display: flex; flex-direction: column; gap: 14px; }
+.cq-lb-in img { width: 100%; max-height: 76vh; object-fit: contain; background: #FFFFFF; border-radius: 12px; }
+.cq-lb-cap { display: grid; grid-template-columns: 44px 1fr 44px; gap: 14px; align-items: center; color: #F2F4F7; }
+.cq-lb-cap b { display: block; color: #FFFFFF; font-family: "Space Grotesk", "Helvetica Neue", Arial, sans-serif; font-size: 1.15rem; }
+.cq-lb-cap span { font-size: 0.95rem; color: #C9D1DC; }
+.cq-lb button { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.55); background: transparent; color: #FFFFFF; font-size: 1.1rem; cursor: pointer; }
+.cq-lb button:hover { background: #FFFFFF; color: #111111; }
+.cq-lb-x { position: absolute; top: -16px; right: -8px; }
+
+/* Why CPQ Lab boxes and approach steps reuse .principles and .principle from site.css */
+.cq-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cq-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.cq-steps .principle .n { display: block; }
+
+/* System map */
+.cq-map { width: 100%; height: auto; display: block; margin-top: 8px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 22px; }
+.cq-map .nt { font-family: "Space Grotesk", "Helvetica Neue", Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #111111; }
+.cq-map .ns { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 11.5px; fill: #555555; }
+.cq-map .lb { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #1F3A5F; }
+.cq-areas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.cq-area { background: #FFFFFF; border: 1px solid #E6E6E6; border-top: 3px solid #1F3A5F; border-radius: 14px; padding: 18px; }
+.cq-area h3 { font-size: 1.05rem; margin: 0 0 8px; }
+.cq-area ul { margin: 0; padding-left: 18px; color: #555555; font-size: 0.92rem; }
+.cq-area li { margin: 3px 0; }
+.cq-area li::marker { color: #1F3A5F; }
+
+/* Capability table */
+.cq-table { width: 100%; border-collapse: collapse; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 14px; overflow: hidden; }
+.cq-table th { text-align: left; font-weight: 600; color: #111111; padding: 14px 20px; border-bottom: 1.5px solid #111111; background: #F7F7F7; }
+.cq-table td { padding: 14px 20px; border-top: 1px solid #E6E6E6; vertical-align: top; color: #555555; }
+.cq-table td:first-child { color: #111111; font-weight: 600; width: 34%; }
+
+.cq-legal { font-size: 0.88rem; color: #8A8A8A; max-width: 80ch; padding: 28px 0 8px; }
+
+@media (max-width: 960px) {
+  .cq-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cq-stats div:nth-child(4) { border-left: 0; }
+  .cq-stats div:nth-child(n+4) { border-top: 1px solid #E6E6E6; }
+  .cq-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-shot.feature-shot { flex-direction: column; }
+  .cq-shot.feature-shot .cq-shot-img { flex: none; border-right: 0; border-bottom: 1px solid #E6E6E6; }
+  .cq-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-three { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .cq-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-stats div + div { border-left: 0; }
+  .cq-stats div:nth-child(n+2) { border-top: 1px solid #E6E6E6; }
+  .cq-gallery, .cq-areas, .cq-steps { grid-template-columns: 1fr; }
+  .cq-table td { display: block; width: auto; }
+  .cq-table td:first-child { width: auto; padding-bottom: 0; border-top: 1px solid #E6E6E6; }
+  .cq-table td + td { border-top: 0; }
+  .cq-table th:last-child { display: none; }
+}

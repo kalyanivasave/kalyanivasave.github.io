@@ -207,9 +207,9 @@
     items.forEach(function (it, i) {
       var y = 14 + i * rowH, w = Math.max(2, (it.share / maxS) * (W - 330));
       var tail = it.share < 0.015;
-      svg += '<text x="220" y="' + (y + 11) + '" text-anchor="end" font-size="11" fill="#66736E">' + esc(it.a.name + ": " + it.x.t) + "</text>";
-      svg += '<rect x="230" y="' + (y + 2) + '" width="' + w.toFixed(1) + '" height="11" rx="3" fill="' + (tail ? "#D9D2CA" : "#255B52") + '"/>';
-      svg += '<text x="' + (236 + w).toFixed(1) + '" y="' + (y + 11) + '" font-size="11" fill="' + (tail ? "#B42318" : "#263431") + '">' + (it.share * 100).toFixed(it.share < 0.01 ? 2 : 1) + "%</text>";
+      svg += '<text x="220" y="' + (y + 11) + '" text-anchor="end" font-size="11" fill="#555555">' + esc(it.a.name + ": " + it.x.t) + "</text>";
+      svg += '<rect x="230" y="' + (y + 2) + '" width="' + w.toFixed(1) + '" height="11" rx="3" fill="' + (tail ? "#D4D4D4" : "#1F3A5F") + '"/>';
+      svg += '<text x="' + (236 + w).toFixed(1) + '" y="' + (y + 11) + '" font-size="11" fill="' + (tail ? "#B42318" : "#111111") + '">' + (it.share * 100).toFixed(it.share < 0.01 ? 2 : 1) + "%</text>";
     });
     svg += "</svg>";
     document.getElementById("pl-chart").innerHTML = svg;

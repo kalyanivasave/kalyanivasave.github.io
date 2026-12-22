@@ -8,7 +8,7 @@
 <meta property="og:title" content="Kalyani Wasave | Product configuration, variant management and product lines">
 <meta property="og:description" content="Kalyani Wasave works on products with thousands of variants: configuration rules, BOMs, engineering change and portfolio decisions in configure-to-order manufacturing.">
 <meta property="og:image" content="https://kalyanivasave.github.io/assets/img/rules-lab.png">
-<meta name="theme-color" content="#255B52">
+<meta name="theme-color" content="#1F3A5F">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -18,7 +18,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261222b">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -36,12 +36,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Making complex manufactured products manageable.</h1>
-      <p class="intro">Hi, I'm Kalyani. I work in discrete manufacturing, on products that come in thousands of variants: the configuration rules, bills of materials and engineering changes that decide whether a configured order can be quoted, built and shipped on time.</p>
-      <p class="intro">My work spans access control devices at Reliance Jio, HVAC and power equipment at Lumina Datamatics, and configure-to-order and make-to-order modular office space product lines across 7 brands at <strong>Herman Miller</strong>, the company behind the Eames Lounge Chair and the Aeron, which has ~1.2 million product configurations.</p>
-      <p class="intro">At Herman Miller I also worked on the decisions that shape a product line: which SKUs stay orderable from launch to end of life, how dealer pricing changes, and how to get new products to market faster. We cut time to market by 22%. What interests me most is the whole portfolio: which variants earn their place, which quietly cost more than they sell, and how a product line stays easy to buy as it grows.</p>
+      <p class="kicker" style="flex-wrap:wrap;line-height:1.5">Product Configuration and CPQ &middot; Quote to Order &middot; Pricing and Approvals &middot; BOM and Engineering Change (PLM) &middot; CPQ/EQ to ERP Integration &middot; Product Management</p>
+      <h1>I design and own end to end CPQ/EQ to ERP workflows for configure to order manufacturers.</h1>
+      <p class="intro">I design, implement and support CPQ (Configure, Price, Quote) and enterprise quoting (EQ) solutions end to end for configure to order (CTO) and make to order (MTO) manufacturers whose products come in thousands of variants: product models and rules, pricing and approvals, the integration that carries a configured quote into the ERP, and the bills of materials, routings and engineering changes behind every order. Over 7+ years at Herman Miller (MillerKnoll), Lumina Datamatics and Reliance Jio, I have run 120+ engineering changes a month at 99.5% on time and cut quoting errors by 30% in Infor CPQ, Infor LN and SyteLine. I graduated with a Master of Science in Information Systems from Northeastern University in December 2025 (GPA 3.87).</p>
       <div class="btn-row">
-        <a class="btn" href="/articles/">Read my articles</a>
+        <a class="btn" href="/builds/cpq-lab.html">View CPQ Lab</a>
         <a class="btn ghost" href="/builds/">Explore the labs</a>
       </div>
       <div class="stats">
@@ -65,22 +64,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section featured" id="featured" aria-labelledby="featured-h">
   <div class="wrap">
     <div class="block-head">
-      <div><span class="kicker">Featured project</span><h2 id="featured-h">Configuration Portfolio Cockpit</h2></div>
+      <div><span class="kicker">Featured project</span><h2 id="featured-h">CPQ Lab</h2></div>
       <a class="btn ghost" href="/builds/">See all labs</a>
     </div>
     <article class="feature feature-star">
-      <div class="media"><img src="/assets/img/cockpit.png" alt="The Configuration Portfolio Cockpit showing where complexity sits across 41 dispenser configurations"></div>
+      <div class="media" style="align-items:center"><img style="height:auto;max-height:none;object-fit:contain" src="/assets/img/cpq-lab/configurator-3d.webp" alt="CPQ Lab configurator with a live 3D model of a configured concrete mixer truck" width="840" height="526"></div>
       <div class="body">
-        <p class="lead">A product line review for a real manufacturer. I took Lancer Worldwide's 21 current beverage dispensers and built the tool I'd want in the room when a product line team decides what stays in the price book.</p>
-        <p>It ranks every configuration by revenue, charges each one for the unique parts only it uses, and recommends whether to quick-ship, keep, reprice, restrict, merge, phase out or retire it. Then it tests the configuration rules behind those products against real part numbers from Lancer's public operation manuals.</p>
+        <span class="pill">Configure, Price, Quote (CPQ) and ERP</span>
+        <p class="lead">An end to end Configure, Price, Quote (CPQ) and ERP solution for configure to order manufacturing: from a dealer quote to a released shop floor job, with cost and margin.</p>
+        <p>A product is configured with rule validated options and a live 3D model, priced with quantity breaks and approvals, and sent to the ERP as a sales order. The ERP builds the bill of materials, routing and job from the same configuration, then rolls up cost and compares planned with actual margin.</p>
         <ul>
-            <li>41 configurations across all 21 current products, ranked A, B and C by revenue</li>
-            <li>Seven possible decisions, from quick-ship to retire, each with its reasons and the checks to make first</li>
-            <li>Configurators for three product families built from real part numbers in Lancer's public manuals, with regression tests</li>
-            <li>A decision log with announce, last order and last ship dates for the review board</li>
+            <li>19 modules and 140 application screens across quoting, configuration, ERP, integration and finance</li>
+            <li>A rules engine with model studio and simulator, and 6 configurable product models</li>
+            <li>CPQ to ERP integration with message tracking, error recovery and acknowledgements</li>
+            <li>500+ automated test checks and guided tours for new users</li>
           </ul>
-        <p class="note">Volumes, prices and costs are practice data. Part numbers and install rules are Lancer's own, from public documents.</p>
-        <div class="btn-row"><a class="btn" href="/builds/configuration-cockpit.html">Open the cockpit</a></div>
+        <div class="btn-row"><a class="btn" href="/builds/cpq-lab.html">View the case study</a></div>
       </div>
     </article>
   </div>
@@ -89,10 +88,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="value" aria-labelledby="value-h">
   <div class="wrap">
     <div class="value-head"><h2 id="value-h">What I bring</h2></div>
-    <div class="value-grid">
+    <div class="value-grid four">
       <div class="value-item"><div class="num">5,000+<small>configurable products modelled</small></div><h3>Product configuration and CPQ</h3><p>Constraint-based models, 150% BOMs and routings in the Infor LN Product Configurator and Infor CPQ. Quoting errors cut by 30% for North American B2B dealers and OEMs.</p></div>
       <div class="value-item"><div class="num">120+<small>engineering changes a month</small></div><h3>Engineering change and PLM</h3><p>ECR to ECO to ECN at 99.5% on time, with cycle time cut by 45%. Effectivity, impact analysis and open orders handled, not hoped for.</p></div>
-      <div class="value-item"><div class="num">7<small>brands, NPI to end of life</small></div><h3>Product and portfolio decisions</h3><p>SKU orderability, lifecycle and dealer pricing across 7 brands, 22% faster time-to-market, and an AI product taken from customer interviews to paying pilots.</p></div>
+      <div class="value-item"><div class="num">3 months<small>idea to MVP with paying pilots</small></div><h3>Product ownership</h3><p>As Product Owner at Bantrly, I took a new AI B2B product from 15+ customer interviews to an MVP in 3 months, with zero release rollbacks and 2 paying pilot customers, then raised user activation from 45% to 80% in 6 weeks. At Herman Miller, I owned SKU orderability, lifecycle and dealer pricing across 7 brands, and helped cut time to market by 22%.</p></div>
+      <div class="value-item"><div class="num">19<small>modules built using Claude Code</small></div><h3>AI and automation</h3><p>I use AI as part of my daily work. CPQ Lab, a 19 module CPQ to ERP solution with 500+ automated test checks, was designed, specified and tested by me using Claude Code. I also work with the OpenAI and Claude APIs and n8n to automate everyday workflows.</p></div>
     </div>
   </div>
 </section>
@@ -110,8 +110,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
 
     <div class="block">
-      <div class="block-head"><h3>Labs</h3><p>Two working models I built: one for the rules behind a single product, one for the decisions behind a whole portfolio.</p><a class="btn small" href="/builds/">Explore both labs</a></div>
+      <div class="block-head"><h3>Labs</h3><p>Three working models I built: a product line review of a real manufacturer, the rules behind a single product, and the decisions behind a whole portfolio.</p><a class="btn small" href="/builds/">Explore all labs</a></div>
       <article class="feature">
+        <div class="media"><img src="/assets/img/cockpit.png" alt="The Configuration Portfolio Cockpit showing where complexity sits across 41 dispenser configurations"></div>
+      <div class="body">
+        <span class="pill">Portfolio and configuration</span>
+        <h3>Configuration Portfolio Cockpit</h3>
+        <p>Every current Lancer Worldwide beverage dispenser in one review: which configurations to push, reprice, restrict or retire, and whether the rules that build them still hold.</p>
+        <ul>
+            <li>41 configurations across all 21 current products, ranked A, B and C by revenue</li>
+            <li>Seven possible decisions, from quick-ship to retire, each with its reasons and the checks to make first</li>
+            <li>Configurators for three product families built from real part numbers in Lancer's public manuals, with regression tests</li>
+            <li>A decision log with announce, last order and last ship dates for the review board</li>
+          </ul>
+        <p class="note">Volumes, prices and costs are practice data. Part numbers and install rules are Lancer's own, from public documents.</p>
+        <div class="btn-row"><a class="btn" href="/builds/configuration-cockpit.html">Open the cockpit</a></div>
+      </div>
+    </article>
+      <article class="feature reverse">
         <div class="media"><img src="/assets/img/rules-lab.png" alt="The Rules Lab showing a configured lock, its bill of materials and routing"></div>
         <div class="body">
           <span class="pill">Configuration lab</span>
@@ -125,7 +141,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div class="btn-row"><a class="btn" href="/builds/rules-lab.html">Open the Rules Lab</a></div>
         </div>
       </article>
-      <article class="feature reverse">
+      <article class="feature">
         <div class="media"><img src="/assets/img/portfolio-lab.png" alt="The Portfolio Lab showing keep, retire and reprice decisions with their impact on net contribution"></div>
         <div class="body">
           <span class="pill">Portfolio lab</span>
@@ -143,7 +159,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <div class="block">
       <div class="block-head"><h3>Glossary</h3><p>14 full entries and 33 quick definitions, written the way I'd explain them to a new analyst on day one.</p><a class="btn small" href="/glossary.html">Open the glossary</a></div>
-      <div class="term-grid"><a class="term-card" href="/glossary/configure-to-order.html"><h3>Configure to order (CTO)</h3><p>A strategy where the product is engineered in advance as options and modules, and a specific variant is only assembled once a customer has chosen it.</p></a><a class="term-card" href="/glossary/150-percent-bom.html"><h3>150% BOM</h3><p>One bill of materials that holds every part any variant of a product family could need, with a condition on each line that decides when it is used.</p></a><a class="term-card" href="/glossary/variant-management.html"><h3>Variant management</h3><p>The discipline of deciding which product variants a company offers, how they are defined, and how their cost and complexity are kept under control over their whole life.</p></a><a class="term-card" href="/glossary/combinatorial-explosion.html"><h3>Combinatorial explosion</h3><p>The way the number of possible product variants multiplies, rather than adds, with every new option, until it outgrows anyone&#x27;s ability to test or stock it.</p></a><a class="term-card" href="/glossary/sku-rationalization.html"><h3>SKU rationalization</h3><p>A periodic review that removes products or options whose volume, margin or strategic value no longer justifies the cost of keeping them.</p></a><a class="term-card" href="/glossary/zombie-variants.html"><h3>Zombie variants</h3><p>Options or variants that almost nobody orders but that everyone still has to maintain, because nobody has formally retired them.</p></a></div>
     </div>
   </div>
 </section>
@@ -153,7 +168,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div>
       <span class="kicker">How I think</span>
       <h2>A few things I believe about configurable products</h2>
-      <p class="lede">My depth is in configuration rules, BOM structure and change control. I'm not an expert in every corner of PLM, and these are positions, not laws. Tell me where you'd push back.</p>
+      <p class="lede">My depth is in configuration rules, BOM structure and change control. Tell me where you'd push back.</p>
       <div class="principles">
         <div class="principle"><h3>If it can be quoted, it must be buildable</h3><p>A configurator is a promise. Every constraint exists so the quote, the MBOM and the routing agree before the order reaches the plant.</p></div>
         <div class="principle"><h3>Every option has a running cost</h3><p>Adding a variant takes a meeting. Keeping it costs price-book columns, rules, tests and stock for years. Portfolios should be pruned as deliberately as they grow.</p></div>
